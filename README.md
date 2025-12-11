@@ -22,22 +22,19 @@ Includes a *Undo feature* that restores all files back to their original locatio
 
 🗃️ Project Structure 
 
-File-Organizer/ 
-
+File-Organizer/
 │
+├── organizer.py     # Organizes files based on extensions
+├── undo.py          # Restores files using the log
+├── .gitignore       # Excludes unnecessary files
+└── README.md        # Documentation
 
-├── organizer.py # Organizes files based on extensions
-
-├── undo.py # Restores files using the log
-
-├── .gitignore # Excludes unnecessary files
-
-└── README.md # Documentation 
 
 ⚙️ How It Works 
 
 ▶️ Organize Files Runs through the selected directory and automatically categorizes files based on extension.
 python organizer.py
+
 ⏪ Undo Organization Reads the log file and moves everything back exactly where it was.
 python undo.py
 
