@@ -24,10 +24,10 @@ Includes a *Undo feature* that restores all files back to their original locatio
 
 File-Organizer/ 
 
-│ 
-├── organizer.py # Organizes files based on extensions 
-├── undo.py # Restores files using the log 
-├── .gitignore # Excludes unnecessary files 
+│
+├── organizer.py # Organizes files based on extensions
+├── undo.py # Restores files using the log
+├── .gitignore # Excludes unnecessary files
 └── README.md # Documentation 
 
 ⚙️ How It Works 
